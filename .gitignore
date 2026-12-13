@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environment
+px4-venv/
+
+# Logs
+logs/
+*.log
+
+# Runtime
+.run/
+*.fifo
+
+# Generated world file (can be regenerated with make_world.py)
+worlds/neighborhood.sdf
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
